@@ -87,6 +87,6 @@
 {% endblock footer %}
 
 {% block bodyEnd %}
-  <script src="{{ static('main.min.js', v=app_config.BUILD_VERSION) }}" defer></script>
-  <script src="{{ static('analytics.min.js', v=app_config.BUILD_VERSION) }}" defer></script>
+  <script type="module" src="{{ static('main.min.js', v=app_config.BUILD_VERSION) }}" defer></script>
+  <script type="module" src="{{ static('analytics.min.js', v=app_config.BUILD_VERSION) }}" defer></script>
 {% endblock bodyEnd %}
