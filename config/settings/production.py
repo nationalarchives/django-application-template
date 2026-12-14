@@ -2,7 +2,6 @@ import importlib.util
 import json
 import logging
 import os
-import sys
 from pathlib import Path
 
 from django.core.exceptions import ImproperlyConfigured
